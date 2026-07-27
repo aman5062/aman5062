@@ -10,9 +10,6 @@
 
 
 
-- 🌱 I’m currently learning **MERN**
-
-- 💬 Ask me about **Web Development**
 
 - 📫 How to reach me **amank232004@gmail.com**
 
