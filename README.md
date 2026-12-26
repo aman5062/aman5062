@@ -16,7 +16,7 @@ I like small, fast tools that solve one real problem well. My main open-source p
 | **[DevSharp](https://github.com/aman5062/DevSharp)** | Shows short learning cards while your AI coding assistant works | JavaScript |
 | **[easy-ai](https://github.com/aman5062/easy-ai)** *(alpha)* | AI framework for structured output, traces and cost-aware routing | TypeScript |
 | **[Study Buddy](https://github.com/aman5062/study_buddy)** | Turns PDFs into summaries, flashcards and a chat that knows the document | React, Node.js, pgvector |
-| **[NetSpy](https://github.com/aman5062/Devtool-extension)** | Browser extension that spots personal data in network requests | TypeScript, React |
+| **[NetSpy](https://github.com/aman5062/netspy)** | Browser extension that spots personal data in network requests | TypeScript, React |
 
 ## Tech I work with
 
