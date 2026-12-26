@@ -12,6 +12,9 @@ I like small, fast tools that solve one real problem well. My main open-source p
 | Project | What it does | Built with |
 |---|---|---|
 | **[Piilite](https://github.com/aman5062/Piilite)** · [live playground](https://aman5062.github.io/Piilite/) | Detects and masks Aadhaar, PAN, GSTIN, UPI and more, with zero dependencies | JavaScript |
+| **[jsontide](https://github.com/aman5062/jsontide)** | Reads JSON from an AI model while it is still arriving, with typed partial results | TypeScript |
+| **[tokenpace](https://github.com/aman5062/tokenpace)** | Queues AI requests to stay under rate limits, across servers with Redis | TypeScript, Redis |
+| **[mcp-rig](https://github.com/aman5062/mcp-rig)** | Tests MCP servers, finds unsafe tool descriptions and catches breaking changes | TypeScript |
 | **[grit](https://github.com/aman5062/grit)** | Manage GitHub Projects boards from the terminal, using only the keyboard | Go |
 | **[DevSharp](https://github.com/aman5062/DevSharp)** | Shows short learning cards while your AI coding assistant works | JavaScript |
 | **[easy-ai](https://github.com/aman5062/easy-ai)** *(alpha)* | AI framework for structured output, traces and cost-aware routing | TypeScript |
